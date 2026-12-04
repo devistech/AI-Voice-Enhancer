@@ -1,0 +1,33 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Clean Light Theme Palette (Default Material 3 Aesthetic)
+val LightBackground = Color(0xFFF6F8FC)
+val LightSurface = Color(0xFFFFFFFF)
+val LightSurfaceContainer = Color(0xFFEEF2F9)
+val LightSurfaceContainerHigh = Color(0xFFE4EBF7)
+val LightTextPrimary = Color(0xFF0F172A)
+val LightTextSecondary = Color(0xFF475569)
+val LightOutline = Color(0xFFD5DFEE)
+val LightOutlineVariant = Color(0xFFE2E8F0)
+val LightElectricBlue = Color(0xFF2563EB)
+val LightSoftViolet = Color(0xFF6366F1)
+val LightHeroTintStart = Color(0xFFEEF4FF)
+val LightHeroTintEnd = Color(0xFFF3F0FF)
+val LightSuccessGreen = Color(0xFF10B981)
+val LightErrorRed = Color(0xFFEF4444)
+
+// Dark Theme Palette (Optional via Settings)
+val DeepNavy = Color(0xFF0A0E27)
+val SoftDarkBlue = Color(0xFF141933)
+val DarkSurfaceContainer = Color(0xFF1B2245)
+val DarkSurfaceElevated = Color(0xFF222B56)
+val SoftWhite = Color(0xFFF5F7FA)
+val MutedGray = Color(0xFF9CA3AF)
+val ElectricBlue = Color(0xFF4F8CFF)
+val SoftViolet = Color(0xFF8B7CFF)
+val DarkHeroTintStart = Color(0xFF172047)
+val DarkHeroTintEnd = Color(0xFF1F1B4D)
+val SuccessGreen = Color(0xFF34D399)
+val ErrorRed = Color(0xFFF87171)

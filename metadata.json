@@ -1,0 +1,6 @@
+{
+  "name": "AI Enhancers",
+  "description": "On-device AI audio enhancement app using local processing to restore voice clarity and remove background noise with complete privacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

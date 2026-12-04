@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">AI Enhancers</string>
+    <string name="display_app_name">AI Audio Enhancers</string>
+    <string name="tagline">Restore. Enhance. Listen.</string>
+    <string name="enhance_audio">Enhance Audio</string>
+    <string name="recent_enhancements">Recent Enhancements</string>
+    <string name="view_all">View All</string>
+    <string name="no_enhancements_yet">No enhancements yet</string>
+    <string name="start_first_file">Start with your first file</string>
+    <string name="start_enhancement">Start Enhancement</string>
+    <string name="enhance_another">Enhance Another</string>
+    <string name="settings_title">Settings</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="share">Share</string>
+    <string name="save">Save</string>
+    <string name="sponsored">Sponsored</string>
+    <string name="start_recording">Start Recording</string>
+    <string name="stop_recording">Stop Recording</string>
+    <string name="select_audio_file">Select Audio File</string>
+    <string name="privacy_badge_text">All processing happens on your device. Your audio never leaves your phone.</string>
+    <string name="built_with_love">Built with ❤️ for audio lovers</string>
+</resources>
